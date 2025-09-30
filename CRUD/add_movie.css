@@ -1,0 +1,111 @@
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box button:hover {
+    background-color: black;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+form input {
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid darkslateblue ;
+    border-radius: 2px;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 10px;
+    background: darkslateblue;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+textarea {
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid darkslateblue;
+    border-radius: 2px;
+    resize: vertical;
+}
+
+select {
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid darkslateblue;
+    border-radius: 2px;
+}
+
+  .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+  }
+
+  .rating input {
+    display: none;
+  }
+
+  .rating label {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  /* Saat dihover */
+  .rating label:hover,
+  .rating label:hover ~ label {
+    color: gold;
+  }
+
+  /* Saat dipilih */
+  .rating input:checked ~ label {
+    color: gold;
+  }
+
+hr {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid lightgray;
+}
+
+.register p {
+    margin-bottom: 10px;
+}
+
+.register button {
+    padding: 10px 20px;
+    background: darkslateblue;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
